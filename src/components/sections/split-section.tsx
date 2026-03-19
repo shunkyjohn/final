@@ -33,7 +33,7 @@ export function SplitSection() {
           <p className="text-muted-foreground leading-relaxed mb-8 max-w-md">
             Based in Los Angeles and currently a senior at CU Boulder, I bring
             4+ years of experience in video editing and graphic design to every
-            project. I turn ideas into cinematic stories.
+            project.
           </p>
 
           <div className="flex flex-wrap gap-3">
